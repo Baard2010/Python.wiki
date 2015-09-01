@@ -1,2 +1,4 @@
 Hei
 ***
+
+![Test Bilde](testbilde)
