@@ -9,6 +9,7 @@ Welcome to the Python wiki!
 printf("test");
 ``
 [Link til side 2](Side2)
+[Side 3](Side 3 i Python)
 ___
 # Header
 ## Header
